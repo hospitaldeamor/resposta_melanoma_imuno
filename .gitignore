@@ -1,0 +1,12 @@
+# Patient data: never commit
+versao_simples/
+data/
+*.xlsx
+# Temporary files and saved models
+cache/
+cache_tabpfn/
+results/**/*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*docx
